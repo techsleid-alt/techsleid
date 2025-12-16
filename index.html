@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html class="dark" lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>TechSolutions - Servicios Tecnológicos</title>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#46ec13",
+                        "background-light": "#f6f8f6",
+                        "background-dark": "#142210", // Using a very dark green/black base
+                        "surface-dark": "#1a2c16",
+                        "surface-light": "#ffffff",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden transition-colors duration-300">
+<div class="fixed top-0 left-0 right-0 z-50 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-gray-200 dark:border-[#2c4823]">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<header class="flex items-center justify-between h-20">
+<div class="flex items-center gap-2 text-slate-900 dark:text-white">
+<div class="size-8 text-primary">
+<span class="material-symbols-outlined text-[32px]">hexagon</span>
+</div>
+<h2 class="text-xl font-bold tracking-tight">TechSolutions</h2>
+</div>
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#services">Servicios</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#benefits">Beneficios</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#process">Proceso</a>
+<a class="text-sm font-medium hover:text-primary transition-colors" href="#contact">Contacto</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="hidden sm:flex h-10 px-6 items-center justify-center rounded-full bg-primary text-background-dark text-sm font-bold hover:bg-[#3cd60f] transition-colors shadow-[0_0_15px_rgba(70,236,19,0.3)]">
+                        Cotizar
+                    </button>
+<button class="md:hidden p-2 text-slate-900 dark:text-white">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+</div>
+</div>
+<section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden">
+<div class="absolute top-0 right-0 -mr-20 -mt-20 w-[600px] h-[600px] bg-primary/10 rounded-full blur-[120px] pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-[400px] h-[400px] bg-blue-500/10 rounded-full blur-[100px] pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="flex flex-col lg:flex-row gap-12 items-center">
+<div class="flex-1 text-center lg:text-left">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-surface-dark/50 dark:bg-surface-light/10 border border-primary/20 mb-6">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+<span class="text-xs font-medium text-primary tracking-wide uppercase">Innovación Digital</span>
+</div>
+<h1 class="text-4xl sm:text-5xl lg:text-7xl font-black tracking-tight leading-[1.1] mb-6">
+                        Transformamos su <span class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-blue-400">Negocio</span> con Tecnología.
+                    </h1>
+<p class="text-lg sm:text-xl text-slate-600 dark:text-gray-300 max-w-2xl mx-auto lg:mx-0 mb-8 leading-relaxed">
+                        Soluciones a medida para la era moderna. Impulsamos su crecimiento con innovación, eficiencia y estrategias digitales probadas.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+<a class="inline-flex items-center justify-center h-12 px-8 rounded-full bg-primary text-background-dark font-bold text-base hover:bg-[#3cd60f] transition-all hover:scale-105 shadow-[0_0_20px_rgba(70,236,19,0.4)]" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+                            Empezar Ahora
+                        </a>
+<button class="h-12 px-8 rounded-full bg-transparent border border-slate-300 dark:border-white/20 text-slate-900 dark:text-white font-bold text-base hover:bg-slate-100 dark:hover:bg-white/10 transition-all flex items-center justify-center gap-2">
+<span>Ver Proyectos</span>
+<span class="material-symbols-outlined text-sm">arrow_outward</span>
+</button>
+</div>
+</div>
+<div class="flex-1 w-full max-w-[600px] lg:max-w-none">
+<div class="relative rounded-2xl overflow-hidden shadow-2xl border border-white/10 aspect-[4/3] group">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-10"></div>
+<img alt="Team working on modern technology solutions in a digital office" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" data-alt="Team working on modern technology solutions in a digital office" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCW_7avWgJdG3B2wk2KGf7i5Wqx0xyOIr-ogCg1nhlY6AAU7Qb2qifzSockP54i7lxsooKbj_ClflPjcbxm-URYjws-UOR9cJdjG7ieK05LrYZWvAsLSD1wrKy2udUHX9Ag0xI2hjW6R2w1b8yghF6rByJ8VJpLNiNAqG46mOIkJnXZ5DxjBTMtkzxq-NvnXszISsKjnk1-A1LzThRgM0AESyyAmP4Slcn54J8M42YPIR-IV3aFQaptPAgd5PAriR1fXbZXhMvded5H"/>
+<div class="absolute bottom-6 left-6 right-6 z-20 bg-background-dark/80 backdrop-blur-md border border-white/10 p-4 rounded-xl flex items-center gap-4">
+<div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<div>
+<p class="text-white font-bold">Crecimiento Acelerado</p>
+<p class="text-gray-400 text-sm">+200% eficiencia promedio</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-white dark:bg-[#1a2c16] relative overflow-hidden" id="services">
+<div class="absolute inset-0 bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] pointer-events-none"></div>
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-3xl">
+<span class="text-primary font-bold tracking-wider uppercase text-sm mb-3 block">Nuestras Capacidades</span>
+<h2 class="text-4xl md:text-5xl font-black text-slate-900 dark:text-white mb-6 leading-tight">
+                        Servicios tecnológicos <br class="hidden md:block"/> de alto impacto.
+                    </h2>
+<p class="text-slate-600 dark:text-gray-400 text-lg max-w-2xl leading-relaxed">
+                        Ofrecemos un catálogo completo de soluciones diseñadas para potenciar la eficiencia, seguridad y presencia digital de su empresa.
+                    </p>
+</div>
+<div class="hidden md:block">
+<a class="group flex items-center gap-2 text-slate-900 dark:text-white font-bold hover:text-primary transition-colors" href="#contact">
+<span>Solicitar cotización</span>
+<span class="w-8 h-8 rounded-full bg-slate-100 dark:bg-white/10 flex items-center justify-center group-hover:bg-primary group-hover:text-background-dark transition-all duration-300">
+<span class="material-symbols-outlined text-sm">arrow_forward</span>
+</span>
+</a>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<div class="group relative bg-slate-50 dark:bg-background-dark rounded-[2rem] p-8 border border-slate-200 dark:border-[#2c4823] hover:border-primary transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="w-20 h-20 rounded-2xl bg-white dark:bg-[#20361a] flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300 shadow-[0_0_20px_-5px_rgba(0,0,0,0.05)] dark:shadow-[0_0_30px_-10px_rgba(70,236,19,0.2)]">
+<span class="material-symbols-outlined text-[40px]">laptop_mac</span>
+</div>
+<h3 class="text-2xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors">Creación de Páginas Web</h3>
+<p class="text-slate-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
+                        Diseñamos sitios web profesionales y optimizados que fortalecen su marca y aumentan sus ventas en el entorno digital.
+                    </p>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Diseño Responsive y UX/UI</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Optimización SEO Avanzada</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Integración de E-commerce</span>
+</li>
+</ul>
+<a class="pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between mt-auto w-full" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Más detalles</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="group relative bg-slate-50 dark:bg-background-dark rounded-[2rem] p-8 border border-slate-200 dark:border-[#2c4823] hover:border-primary transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="w-20 h-20 rounded-2xl bg-white dark:bg-[#20361a] flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300 shadow-[0_0_20px_-5px_rgba(0,0,0,0.05)] dark:shadow-[0_0_30px_-10px_rgba(70,236,19,0.2)]">
+<span class="material-symbols-outlined text-[40px]">point_of_sale</span>
+</div>
+<h3 class="text-2xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors">Puntos de Venta (POS)</h3>
+<p class="text-slate-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
+                        Simplifique sus operaciones comerciales con sistemas de punto de venta ágiles, seguros y fáciles de usar.
+                    </p>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Gestión de Inventario Real</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Facturación Electrónica</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Reportes y Analíticas</span>
+</li>
+</ul>
+<a class="pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between mt-auto w-full" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Más detalles</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="group relative bg-slate-50 dark:bg-background-dark rounded-[2rem] p-8 border border-slate-200 dark:border-[#2c4823] hover:border-primary transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="w-20 h-20 rounded-2xl bg-white dark:bg-[#20361a] flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300 shadow-[0_0_20px_-5px_rgba(0,0,0,0.05)] dark:shadow-[0_0_30px_-10px_rgba(70,236,19,0.2)]">
+<span class="material-symbols-outlined text-[40px]">support_agent</span>
+</div>
+<h3 class="text-2xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors">Soporte Técnico</h3>
+<p class="text-slate-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
+                        Asistencia técnica especializada para resolver incidencias y mantener sus equipos funcionando al máximo rendimiento.
+                    </p>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Mantenimiento Preventivo</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Soporte Remoto y En Sitio</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Diagnóstico de Hardware</span>
+</li>
+</ul>
+<a class="pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between mt-auto w-full" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Más detalles</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="group relative bg-slate-50 dark:bg-background-dark rounded-[2rem] p-8 border border-slate-200 dark:border-[#2c4823] hover:border-primary transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="w-20 h-20 rounded-2xl bg-white dark:bg-[#20361a] flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300 shadow-[0_0_20px_-5px_rgba(0,0,0,0.05)] dark:shadow-[0_0_30px_-10px_rgba(70,236,19,0.2)]">
+<span class="material-symbols-outlined text-[40px]">router</span>
+</div>
+<h3 class="text-2xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors">Redes y Network</h3>
+<p class="text-slate-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
+                        Implementación de infraestructura de red robusta y segura para garantizar una conectividad empresarial ininterrumpida.
+                    </p>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Cableado Estructurado</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Configuración de Servidores</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Redes Wi-Fi Empresariales</span>
+</li>
+</ul>
+<a class="pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between mt-auto w-full" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Más detalles</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="group relative bg-slate-50 dark:bg-background-dark rounded-[2rem] p-8 border border-slate-200 dark:border-[#2c4823] hover:border-primary transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="w-20 h-20 rounded-2xl bg-white dark:bg-[#20361a] flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300 shadow-[0_0_20px_-5px_rgba(0,0,0,0.05)] dark:shadow-[0_0_30px_-10px_rgba(70,236,19,0.2)]">
+<span class="material-symbols-outlined text-[40px]">videocam</span>
+</div>
+<h3 class="text-2xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors">Cámaras de Seguridad</h3>
+<p class="text-slate-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
+                        Proteja sus activos con sistemas de videovigilancia de última generación y monitoreo constante.
+                    </p>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Cámaras IP Alta Definición</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Monitoreo Remoto (App)</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Grabación en Nube/Local</span>
+</li>
+</ul>
+<a class="pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between mt-auto w-full" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Más detalles</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+<div class="group relative bg-slate-50 dark:bg-background-dark rounded-[2rem] p-8 border border-slate-200 dark:border-[#2c4823] hover:border-primary transition-all duration-300 hover:-translate-y-2 hover:shadow-xl hover:shadow-primary/5 flex flex-col h-full">
+<div class="w-20 h-20 rounded-2xl bg-white dark:bg-[#20361a] flex items-center justify-center text-primary mb-6 shadow-sm group-hover:bg-primary group-hover:text-background-dark transition-colors duration-300 shadow-[0_0_20px_-5px_rgba(0,0,0,0.05)] dark:shadow-[0_0_30px_-10px_rgba(70,236,19,0.2)]">
+<span class="material-symbols-outlined text-[40px]">campaign</span>
+</div>
+<h3 class="text-2xl font-bold mb-3 text-slate-900 dark:text-white group-hover:text-primary transition-colors">Community Manager Profesional</h3>
+<p class="text-slate-600 dark:text-gray-400 mb-6 text-sm leading-relaxed">
+                        Construimos y gestionamos su comunidad online para fortalecer la lealtad de marca y maximizar el alcance de su mensaje.
+                    </p>
+<ul class="space-y-3 mb-8 flex-grow">
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Estrategia de Contenidos</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Gestión de Interacciones</span>
+</li>
+<li class="flex items-start gap-3 text-slate-700 dark:text-gray-300 text-sm">
+<span class="material-symbols-outlined text-primary text-[20px] shrink-0">check</span>
+<span>Análisis de Crecimiento</span>
+</li>
+</ul>
+<a class="pt-6 border-t border-slate-200 dark:border-white/10 flex items-center justify-between mt-auto w-full" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+<span class="text-sm font-bold text-slate-900 dark:text-white">Más detalles</span>
+<span class="material-symbols-outlined text-primary group-hover:translate-x-1 transition-transform">arrow_right_alt</span>
+</a>
+</div>
+</div>
+<div class="mt-10 md:hidden text-center">
+<a class="inline-flex items-center gap-2 text-primary font-bold" href="#contact">
+                    Solicitar cotización <span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+</div>
+</section>
+<section class="py-24 relative overflow-hidden" id="benefits">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<div class="order-2 lg:order-1 relative">
+<div class="grid grid-cols-2 gap-4">
+<div class="space-y-4 mt-8">
+<div class="h-64 rounded-2xl bg-cover bg-center" data-alt="Data analytics dashboard displayed on a monitor" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDAfsnfyFC3deEaUt1H_UHBJlHY5QCYLLy_fLgK42mGZ9fo1zaI5QjKq1_6l9Xx7B3q2lLbeJFZf3rr8u-2_YmudzYO25c-m6KpWokClWCJM9XPEt0ESLJLIc7ASRcUEDBj_s4QwzAl6LKF4e95ItvyAwlbQDdVEYeNqgk0QZ9vAi-FrKgBnXoarvPdYI3Hh1gJ5esLC6X5DBPKgIMl2cDjaCro2Y310CeX8WQMuxPA0Gum14mUguW0IHrsVKxzYu3nhdZhU992oDJT');"></div>
+<div class="p-6 bg-surface-dark/50 border border-[#2c4823] rounded-2xl">
+<span class="text-4xl font-bold text-primary">98%</span>
+<p class="text-sm text-gray-300 mt-1">Satisfacción del Cliente</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="p-6 bg-primary rounded-2xl text-background-dark">
+<span class="material-symbols-outlined text-4xl mb-2">schedule</span>
+<p class="font-bold">Soporte 24/7</p>
+</div>
+<div class="h-64 rounded-2xl bg-cover bg-center" data-alt="Diverse team discussing technology strategy in a meeting room" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAdxsnuBQ9NoxPeTVlU3abELgMvF1vsoZZA8X0zfXvHxOjnmhndSkXiKMW4LqiHn01N7RIQVRxTfLck73726tW7hon3kujD5Sky-i27USgw2MroarJrdMsSYTvO4wVr2M1yvHO_6EQIJCtmIba9awV6j5BD7mmVBKc5TFETCAcUdFQVvveBv9IkNx_ne2kEmR14O2FIYN0EKCkrA8s2uuUnDrMs2kr8xhGAB0oaMdSOo20kA6sCSGCd7iqicGdeSA3yemkaANsgNlFb');"></div>
+</div>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<h2 class="text-3xl md:text-5xl font-bold mb-6">Por Qué Elegirnos</h2>
+<p class="text-slate-600 dark:text-gray-300 text-lg mb-8">
+                        Nos destacamos por nuestra eficiencia operativa, innovación constante y un compromiso inquebrantable con la calidad de cada entrega.
+                    </p>
+<div class="space-y-6">
+<div class="flex gap-4">
+<div class="mt-1">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">bolt</span>
+</div>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-1">Eficiencia Operativa</h4>
+<p class="text-slate-600 dark:text-gray-400">Optimizamos procesos existentes para reducir costos y tiempos de entrega.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">auto_awesome</span>
+</div>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-1">Innovación Constante</h4>
+<p class="text-slate-600 dark:text-gray-400">Utilizamos las últimas herramientas y frameworks para mantenerlo competitivo.</p>
+</div>
+</div>
+<div class="flex gap-4">
+<div class="mt-1">
+<div class="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined">verified_user</span>
+</div>
+</div>
+<div>
+<h4 class="text-xl font-bold mb-1">Seguridad Garantizada</h4>
+<p class="text-slate-600 dark:text-gray-400">Sus datos y operaciones están protegidos con los más altos estándares de la industria.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-24 bg-slate-50 dark:bg-[#1a2c16]" id="process">
+<div class="max-w-[960px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center mb-16">
+<h2 class="text-3xl md:text-4xl font-bold mb-4">Nuestro Proceso de Trabajo</h2>
+<p class="text-slate-600 dark:text-gray-400">Un enfoque estructurado y transparente para garantizar el éxito.</p>
+</div>
+<div class="relative">
+<div class="absolute left-[20px] md:left-1/2 top-0 bottom-0 w-0.5 bg-slate-200 dark:bg-[#2c4823] md:-translate-x-1/2"></div>
+<div class="space-y-12 relative">
+<div class="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-0">
+<div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 pl-12 md:pl-0">
+<h3 class="text-xl font-bold text-primary">Descubrimiento</h3>
+<p class="text-slate-600 dark:text-gray-400 mt-2">Semana 1. Analizamos sus necesidades, objetivos y desafíos actuales para definir el alcance.</p>
+</div>
+<div class="absolute left-0 md:relative md:left-auto md:w-0 flex justify-center order-1 md:order-2 z-10">
+<div class="w-10 h-10 rounded-full bg-background-light dark:bg-background-dark border-4 border-primary flex items-center justify-center">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-3 hidden md:block"></div>
+</div>
+<div class="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-0">
+<div class="md:w-1/2 md:pr-12 order-3 md:order-1 hidden md:block"></div>
+<div class="absolute left-0 md:relative md:left-auto md:w-0 flex justify-center order-1 md:order-2 z-10">
+<div class="w-10 h-10 rounded-full bg-background-light dark:bg-background-dark border-4 border-primary flex items-center justify-center">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-2 md:order-3 pl-12 md:pl-0">
+<h3 class="text-xl font-bold text-primary">Estrategia</h3>
+<p class="text-slate-600 dark:text-gray-400 mt-2">Semana 2. Diseñamos un plan de acción detallado y seleccionamos las tecnologías adecuadas.</p>
+</div>
+</div>
+<div class="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-0">
+<div class="md:w-1/2 md:pr-12 md:text-right order-2 md:order-1 pl-12 md:pl-0">
+<h3 class="text-xl font-bold text-primary">Ejecución</h3>
+<p class="text-slate-600 dark:text-gray-400 mt-2">Semanas 3-6. Nuestro equipo de expertos desarrolla e implementa las soluciones acordadas.</p>
+</div>
+<div class="absolute left-0 md:relative md:left-auto md:w-0 flex justify-center order-1 md:order-2 z-10">
+<div class="w-10 h-10 rounded-full bg-background-light dark:bg-background-dark border-4 border-primary flex items-center justify-center">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-3 hidden md:block"></div>
+</div>
+<div class="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-0">
+<div class="md:w-1/2 md:pr-12 order-3 md:order-1 hidden md:block"></div>
+<div class="absolute left-0 md:relative md:left-auto md:w-0 flex justify-center order-1 md:order-2 z-10">
+<div class="w-10 h-10 rounded-full bg-background-light dark:bg-background-dark border-4 border-primary flex items-center justify-center">
+<span class="w-2 h-2 bg-primary rounded-full"></span>
+</div>
+</div>
+<div class="md:w-1/2 md:pl-12 order-2 md:order-3 pl-12 md:pl-0">
+<h3 class="text-xl font-bold text-primary">Lanzamiento</h3>
+<p class="text-slate-600 dark:text-gray-400 mt-2">Semana 7. Despliegue final, pruebas de calidad y entrega del proyecto completo.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-16 border-t border-slate-200 dark:border-[#2c4823] bg-background-light dark:bg-background-dark">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<p class="text-sm font-semibold uppercase tracking-widest text-slate-500 dark:text-gray-500 mb-8">Empresas innovadoras que confían en nosotros</p>
+<div class="flex flex-wrap justify-center gap-8 md:gap-16 opacity-70 grayscale hover:grayscale-0 transition-all duration-500">
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700 dark:text-white">
+<span class="material-symbols-outlined text-3xl">token</span> NexTech
+                </div>
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700 dark:text-white">
+<span class="material-symbols-outlined text-3xl">all_inclusive</span> InfinityLoop
+                </div>
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700 dark:text-white">
+<span class="material-symbols-outlined text-3xl">polymer</span> PolyCorp
+                </div>
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700 dark:text-white">
+<span class="material-symbols-outlined text-3xl">hive</span> DataHive
+                </div>
+<div class="flex items-center gap-2 text-xl font-bold text-slate-700 dark:text-white">
+<span class="material-symbols-outlined text-3xl">hub</span> NetHub
+                </div>
+</div>
+</div>
+</section>
+<section class="py-24 relative overflow-hidden" id="contact">
+<div class="absolute inset-0 bg-[#0f190c] dark:bg-[#0a1108]"></div>
+<div class="absolute top-0 right-0 w-full h-full bg-[radial-gradient(circle_at_top_right,_var(--tw-gradient-stops))] from-primary/10 via-transparent to-transparent opacity-50"></div>
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+<div class="grid lg:grid-cols-2 gap-16">
+<div>
+<h2 class="text-4xl md:text-5xl font-black text-white mb-6">¿Listo para innovar?</h2>
+<p class="text-gray-400 text-lg mb-8 max-w-md">Contáctenos hoy para una consulta gratuita y descubra cómo podemos transformar su negocio.</p>
+<div class="space-y-6">
+<div class="flex items-center gap-4 text-white">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">mail</span>
+</div>
+<div>
+<p class="text-sm text-gray-400">Correo Electrónico</p>
+<p class="font-medium">techsleidusa@gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-white">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">call</span>
+</div>
+<div>
+<p class="text-sm text-gray-400">Teléfono</p>
+<p class="font-medium">+52 56 3465 0556</p>
+</div>
+</div>
+<div class="flex items-center gap-4 text-white">
+<div class="w-12 h-12 rounded-full bg-white/10 flex items-center justify-center">
+</div>
+<div>
+
+</div>
+</div>
+</div>
+</div>
+<div class="bg-white dark:bg-[#1a2c16] rounded-3xl p-8 border border-slate-200 dark:border-[#2c4823] shadow-2xl flex flex-col justify-center items-center text-center">
+<div class="w-20 h-20 bg-green-100 dark:bg-green-900/30 rounded-full flex items-center justify-center mb-6">
+<span class="text-green-500 text-5xl font-bold">
+<svg class="w-10 h-10 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.669-.7c.987.545 2.051.841 3.228.841 3.183 0 5.768-2.586 5.769-5.766.001-3.182-2.585-5.766-5.768-5.766zm9.969 5.766c-.004 5.378-4.373 9.748-9.75 9.75-1.638 0-3.32-.422-4.885-1.127l-5.365 1.408 1.439-5.234c-.793-1.677-1.192-3.411-1.192-5.127C2.251 6.173 6.619 1.805 11.996 1.805c5.377.001 9.75 4.372 9.754 9.752z"></path>
+</svg>
+</span>
+</div>
+<h3 class="text-2xl font-bold mb-4 text-slate-900 dark:text-white">¿Prefieres un chat rápido?</h3>
+<p class="text-slate-600 dark:text-gray-400 mb-8 max-w-sm">
+                        Estamos disponibles en WhatsApp para responder tus dudas y cotizar tu proyecto al instante.
+                    </p>
+<a class="w-full py-4 rounded-full bg-[#25D366] text-white font-bold text-lg hover:bg-[#20bd5a] transition-all shadow-lg shadow-[#25D366]/20 flex items-center justify-center gap-2 group" href="https://wa.me/525634650556" rel="noopener noreferrer" target="_blank">
+<span class="material-symbols-outlined text-xl group-hover:scale-110 transition-transform">chat</span>
+                            Contactar por WhatsApp
+                        </a>
+</div>
+</div>
+</div>
+</section>
+<footer class="bg-background-light dark:bg-background-dark pt-20 pb-10 border-t border-slate-200 dark:border-[#2c4823]">
+<div class="max-w-[1280px] mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8 mb-16">
+<div class="col-span-2 lg:col-span-2">
+<div class="flex items-center gap-2 mb-6">
+<span class="material-symbols-outlined text-primary text-3xl">hexagon</span>
+<h2 class="text-xl font-bold text-slate-900 dark:text-white">TechSolutions</h2>
+</div>
+<p class="text-slate-600 dark:text-gray-400 max-w-sm mb-6">
+                        Impulsando el futuro digital de las empresas líderes con tecnología de vanguardia y estrategias orientadas a resultados.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white hover:bg-primary hover:text-background-dark transition-colors" href="#">
+<span class="text-sm font-bold">In</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white hover:bg-primary hover:text-background-dark transition-colors" href="#">
+<span class="text-sm font-bold">X</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-slate-200 dark:bg-white/5 flex items-center justify-center text-slate-600 dark:text-white hover:bg-primary hover:text-background-dark transition-colors" href="#">
+<span class="text-sm font-bold">Fb</span>
+</a>
+</div>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white mb-6">Compañía</h3>
+<ul class="space-y-4 text-sm text-slate-600 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Sobre Nosotros</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Carreras</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Blog</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Prensa</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white mb-6">Servicios</h3>
+<ul class="space-y-4 text-sm text-slate-600 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Desarrollo Web</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Soporte Tecnico</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Puntos de venta</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Data Science</a></li>
+</ul>
+</div>
+<div>
+<h3 class="font-bold text-slate-900 dark:text-white mb-6">Legal</h3>
+<ul class="space-y-4 text-sm text-slate-600 dark:text-gray-400">
+<li><a class="hover:text-primary transition-colors" href="#">Privacidad</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Términos</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Cookies</a></li>
+<li><a class="hover:text-primary transition-colors" href="#">Licencias</a></li>
+</ul>
+</div>
+</div>
+<div class="pt-8 border-t border-slate-200 dark:border-[#2c4823] flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-sm text-slate-500 dark:text-gray-500">© 2024 TechSolutions Inc. Todos los derechos reservados.</p>
+<div class="flex items-center gap-2 text-sm text-slate-500 dark:text-gray-500">
+<span class="w-2 h-2 rounded-full bg-green-500"></span>
+<span>Todos los sistemas operativos</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
